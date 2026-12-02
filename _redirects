@@ -1,0 +1,17 @@
+# Anciennes adresses du site -> nouvelles pages
+/clim.html                      /climatisation.html     301
+/climatisation_produit.html     /climatisation.html     301
+/contrat_entretien.html         /climatisation.html     301
+/produit_ventilation.html       /climatisation.html     301
+/produit_elec.html              /electricite.html       301
+/produit_electrique.html        /electricite.html       301
+/chauffage.html                 /pompes-a-chaleur.html  301
+/chauffage_produit.html         /pompes-a-chaleur.html  301
+/photovoltaique_produit.html    /photovoltaique.html    301
+/entreprise.html                /professionnels.html    301
+/formulaire.html                /contact.html           301
+/urgence.html                   /                       301
+/présentation.html              /                       301
+/garantie.html                  /                       301
+/garanties.html                 /                       301
+/alternative.html               /                       301
