@@ -80,7 +80,8 @@ section[id], [id="contenu"] { scroll-margin-top: 120px; }
 .header-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .8rem 0; }
 .brand { display: inline-flex; align-items: center; gap: .6rem; color: #fff; }
 .brand:hover { color: #fff; }
-.brand-mark { width: 44px; height: 40px; }
+.brand-logo { height: 54px; width: auto; }
+.site-footer .brand-logo { height: 62px; }
 .brand-text { display: flex; flex-direction: column; line-height: 1; }
 .brand-name { font-family: var(--font-head); font-weight: 800; font-size: 1.55rem; letter-spacing: .04em; }
 .brand-tag { font-size: .62rem; letter-spacing: .08em; text-transform: uppercase; color: #a9c6f2; margin-top: .3rem; }
@@ -322,7 +323,7 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
   .urgence { padding: 1.4rem 0; }
   .urgence-icon, .urgence-lines { display: none; }
   .urgence p { font-size: .95rem; }
-  .brand-name { font-size: 1.3rem; }
+  .brand-logo { height: 42px; }
   .brand-tag { display: none; }
   .header-phone span { display: none; }
   .header-phone { width: 42px; height: 42px; border-radius: 50%; background: var(--blue); justify-content: center; }
