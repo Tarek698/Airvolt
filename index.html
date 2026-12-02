@@ -1,218 +1,206 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Airvolt – Transformez votre logement avec Airvolt</title> 
-    <meta name="description" content="Sélectionnez le meilleur système de chauffage, optimisez votre consommation d'énergie et améliorez votre confort avec Airvolt." />
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
-    <!-- Favicon principal -->
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    
-    <!-- Favicon pour les appareils Apple -->
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    
-    <!-- Favicon pour Android -->
-    <link rel="icon" sizes="192x192" href="android-chrome-192x192.png">
-    <link rel="icon" sizes="512x512" href="android-chrome-512x512.png">
-    
-    <!-- Favicons supplémentaires -->
-    <link rel="icon" sizes="16x16" href="favicon-16x16.png">
-    <link rel="icon" sizes="32x32" href="favicon-32x32.png">
-
-    <!-- Manifest pour PWA -->
-    <link rel="manifest" href="site.webmanifest">
-        <!-- Balises de données structurées JSON-LD pour ajouter le logo -->
-        <script type="application/ld+json">
-            {
-              "@context": "https://schema.org",
-              "@type": "Organization",
-              "name": "Airvolt",
-              "url": "https://airvolt.fr",
-              "logo": "https://airvolt.fr/logo.png",
-              "sameAs": [
-                "https://www.facebook.com/airvolt",
-                "https://www.instagram.com/airvolt.fr"
-              ]
-            }
-            </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIRVOLT — Climatisation, électricité et solutions énergétiques à Lyon</title>
+  <meta name="description" content="AIRVOLT : climatisation, électricité générale, pompes à chaleur et photovoltaïque pour particuliers et professionnels à Lyon et dans un rayon d'environ 20 km.">
+  <meta name="theme-color" content="#0b2b5b">
+  <link rel="canonical" href="https://airvolt.fr/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AIRVOLT — Climatisation, électricité et solutions énergétiques à Lyon">
+  <meta property="og:description" content="AIRVOLT : climatisation, électricité générale, pompes à chaleur et photovoltaïque pour particuliers et professionnels à Lyon et dans un rayon d'environ 20 km.">
+  <meta property="og:locale" content="fr_FR">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap">
+  <link rel="preload" as="image" href="assets/img/hero-accueil.webp">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"HVACBusiness","name":"AIRVOLT","url":"https://airvolt.fr/",
+   "telephone":"+33695844271","email":"contact@airvolt.fr","logo":"https://airvolt.fr/logo.png",
+   "areaServed":{"@type":"City","name":"Lyon"},
+   "description":"Climatisation, électricité générale, pompes à chaleur et photovoltaïque à Lyon et dans sa région."}
+  </script>
 </head>
 <body>
-
-    <img src="home-3678955.webp" style="display:none;" alt="préchargement">
-
-    <div class="top-navigation">
-        <a href="index.html" class="top-link active">Particulier</a>
-        <a href="entreprise.html" class="top-link">Entreprise</a>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="container header-top">
+    <a class="brand" href="index.html" aria-label="AIRVOLT — accueil"><svg class="brand-mark" viewBox="0 0 48 44" aria-hidden="true"><path d="M24 1 1 43h12.5L24 23.5 34.5 43H47z" fill="#fff"/><path d="M27.5 17 19 31.5h6L22.5 43 33 27h-6l3.5-10z" fill="#1f7aec" stroke="#0b2b5b" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="brand-text"><span class="brand-name">AIRVOLT</span><span class="brand-tag">Climatisation · Électricité · Solutions énergétiques</span></span></a>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+33695844271" aria-label="Appeler AIRVOLT au 06 95 84 42 71"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>06 95 84 42 71</span></a>
+      <a class="btn btn-primary btn-sm" href="contact.html#devis">Demander un devis</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
     </div>
-
-    <header>
-        <div class="header-content">
-            <button class="menu-toggle" aria-label="Menu">
-                &#9776; <!-- Icône burger -->
-            </button>  
-            <a href="index.html"><img src="logo.png" alt="Air Volt Logo" class="logo"></a>
-            <nav>
-                <ul>   
-                    <li class="dropdown">
-                        <a href="#" class="dropdown-toggle">Nos Produits</a>
-                        <ul class="dropdown-menu">
-                            <li><a href="climatisation_produit.html">Climatisation</a></li>
-                            <li><a href="chauffage_produit.html">Pompe à chaleur</a></li>
-                            <li><a href="photovoltaique_produit.html">Panneaux Photovoltaïques</a></li>
-                            <li><a href="produit_elec.html">Électricité générale</a></li>
-                        </ul>
-                    </li>
-                    <li class="dropdown">
-                        <a href="#" class="dropdown-toggle">Vos Besoins</a>
-                        <ul class="dropdown-menu">
-                            <li><a href="clim.html">Climatisation réversible</a></li>
-                            <li><a href="chauffage.html">Chauffage et Eau chaude</a></li>
-                            <li><a href="produit_ventilation.html">Conditionnement de l'air</a></li>
-                            <li><a href="photovoltaique.html">Production d'énergie renouvelable</a></li>
-                            <li><a href="electricite.html">Électricité générale</a></li>
-                        </ul>
-                    </li>
-                    <li class="dropdown">
-                        <a href="#" class="dropdown-toggle">Aide et Service</a>
-                        <ul class="dropdown-menu">
-                            <li><a href="contact.html">Support technique</a></li>
-                            <li><a href="contrat_entretien.html">Contrat d'entretien</a></li>
-                            <li><a href="urgence.html" class="urgent-link">Urgence</a></li>
-                        </ul>
-                    </li>
-                    <li><a href="présentation.html">Notre société</a></li>                </ul>
-            </nav>
-            <div class="contact-info">
-                <a href="formulaire.html" class="cta-button">Besoin d'un devis</a>
-            </div>
+  </div>
+  <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+    <div class="container">
+      <ul>
+        <li><a href="index.html" aria-current="page">Accueil</a></li>
+        <li><a href="climatisation.html">Climatisation</a></li>
+        <li><a href="electricite.html">Électricité générale</a></li>
+        <li><a href="pompes-a-chaleur.html">Pompes à chaleur</a></li>
+        <li><a href="photovoltaique.html">Photovoltaïque</a></li>
+        <li><a href="professionnels.html">Professionnels</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<main id="contenu">
+  <section class="urgence" aria-labelledby="urgence-titre">
+    <div class="container urgence-inner">
+      <div class="urgence-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+      <div>
+        <span class="eyebrow">Dépannage climatisation &amp; électricité</span>
+        <h2 id="urgence-titre">Besoin d'une intervention rapide&nbsp;?</h2>
+        <p>Une panne de climatisation ou un problème électrique&nbsp;? Contactez AIRVOLT pour nous expliquer votre situation et connaître nos disponibilités.</p>
+        <p class="urgence-note">Interventions selon disponibilité, nature de la panne et zone géographique. Toute intervention doit être confirmée au préalable.</p>
+      </div>
+      <div class="urgence-contact">
+        <div class="urgence-lines">
+          <a href="tel:+33695844271"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>06 95 84 42 71</a>
+          <a href="mailto:contact@airvolt.fr?subject=Demande%20d%27intervention%20rapide"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>contact@airvolt.fr</a>
         </div>
-        <div class="overlay"></div>
-    </header>
-    
-    <section class="hero">
-        <div class="hero-content">
-            <h1>AIRVOLT</h1>
-            <p>Découvrez nos solutions.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="tel:+33695844271"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Appeler AIRVOLT</a>
+          <a class="btn btn-ghost" href="mailto:contact@airvolt.fr?subject=Demande%20d%27intervention%20rapide"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Envoyer un e-mail</a>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <section class="image-gallery">
-        <div class="image-gallery-grid">
-            <div class="gallery-item large">
-                <a href="photovoltaique.html"><img src="panneaux.jpeg" alt="Installer près de chez moi" loading="lazy"></a>
-                <div class="overlay-text">Transition énergétique</div>
-            </div>
-            <div class="gallery-item medium">
-                <a href="clim.html"><img src="Climatiseur-fixe.jpeg" alt="Climatisation" loading="lazy"></a>
-                <div class="overlay-text">Climatisation</div>
-            </div>
-            <div class="gallery-item small">
-                <a href="chauffage.html"><img src="chauffage.jpg" alt="Pompe à chaleur et eau chaude" loading="lazy"></a>
-                <div class="overlay-text">Pompe à chaleur</div>
-            </div>
-            <div class="gallery-item medium">
-                <a href="electricite.html"><img src="tableau.jpg" alt="Électricité générale" loading="lazy"></a>
-                <div class="overlay-text">Électricité générale</div>
-            </div>
-            <div class="gallery-item wide">
-                <a href="urgence.html"><img src="DEPANNAGE+1+mp+charpente-640w (1).png" alt="Besoin d'aide ?" loading="lazy"></a>
-                <div class="overlay-text2"></div>
-            </div>
-            <div class="gallery-item small">
-                <a href="produit_ventilation.html"><img src="prix-vmc-double-flux.jpg" alt="Traitement de l'air" loading="lazy"></a>
-                <div class="overlay-text">Traitement de l'air</div>
-            </div>
+  <section class="hero hero-home" style="background-image:url('assets/img/hero-accueil.webp')">
+    <div class="container">
+      <h1>AIRVOLT<span>Climatisation, électricité et solutions énergétiques</span></h1>
+      <p class="hero-lead">Votre partenaire pour vos travaux de climatisation et d'électricité à Lyon et dans sa région.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="contact.html#devis"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>Demander un devis</a>
+        <a class="btn btn-light" href="tel:+33695844271"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Appeler AIRVOLT</a>
+      </div>
+    </div>
+  </section>
 
-        </div>
-    </section>
+  <section class="section" aria-labelledby="activites">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Nos domaines d'intervention</span>
+        <h2 id="activites">Des solutions pour les particuliers et les professionnels</h2>
+        <p class="lead">AIRVOLT accompagne les particuliers et les professionnels dans leurs projets d'installation, de rénovation, d'entretien et de contrôle selon les équipements concernés.</p>
+      </div>
+      <div class="grid grid-5">
+        <a class="service-card" href="climatisation.html">
+          <div class="thumb"><img src="assets/img/climatisation-technicien.webp" alt="" loading="lazy" width="400" height="300"></div>
+          <div class="body"><h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h20M12 2v20M20 16l-4-4 4-4M4 8l4 4-4 4M16 4l-4 4-4-4M8 20l4-4 4 4"/></svg>Climatisation</h3><p>Fourniture, installation et entretien.</p><span class="more">En savoir plus <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        </a>
+        <a class="service-card" href="electricite.html">
+          <div class="thumb"><img src="assets/img/electricite-tableau.webp" alt="" loading="lazy" width="400" height="300"></div>
+          <div class="body"><h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Électricité générale</h3><p>Installations neuves, rénovation, contrôle et vérification.</p><span class="more">En savoir plus <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        </a>
+        <a class="service-card" href="pompes-a-chaleur.html">
+          <div class="thumb contain"><img src="assets/img/pompe-a-chaleur.webp" alt="" loading="lazy" width="400" height="300"></div>
+          <div class="body"><h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/><path d="M11.5 17.5V9"/></svg>Pompes à chaleur</h3><p>Étude, fourniture, installation et prestations adaptées aux équipements.</p><span class="more">En savoir plus <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        </a>
+        <a class="service-card" href="photovoltaique.html">
+          <div class="thumb"><img src="assets/img/photovoltaique-toiture.webp" alt="" loading="lazy" width="400" height="300"></div>
+          <div class="body"><h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>Photovoltaïque</h3><p>Étude, fourniture, installation, contrôle et diagnostic.</p><span class="more">En savoir plus <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        </a>
+        <a class="service-card" href="professionnels.html">
+          <div class="thumb"><img src="assets/img/professionnels-bureaux.webp" alt="" loading="lazy" width="400" height="300"></div>
+          <div class="body"><h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></svg>Professionnels</h3><p>Travaux, entretien des climatisations, maintenance et interventions électriques.</p><span class="more">En savoir plus <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div>
+        </a>
+      </div>
+      <div class="info"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><p>Chaque projet est étudié selon les besoins du client, les caractéristiques du bâtiment et les contraintes techniques.</p></div>
+    </div>
+  </section>
 
-    <section class="quality">
-        <div class="quality-content">
-            <div class="quality-text">
-                <h2>FAITES APPEL À NOS SPÉCIALISTES</h2>
-                <p>Chez Airvolt, notre priorité est de vous accompagner à chaque étape de votre projet. Notre équipe de spécialistes est à votre disposition pour répondre à toutes vos questions et vous conseiller dans vos choix. 
-                    Que ce soit pour sélectionner le meilleur système de chauffage, optimiser votre consommation d'énergie grâce aux panneaux photovoltaïques, ou résoudre des problèmes électriques, nous sommes là pour vous apporter des solutions adaptées et personnalisées.
-                    Faites confiance à notre expertise pour vous offrir un service sur mesure et garantir la réussite de vos projets. Votre satisfaction est notre engagement.</p>
-            </div>
-            <div class="quality-logo">
-                <img src="technicien.png" alt="Qualité Air Volt" class="uniform-logo" loading="lazy">
-            </div>
-        </div>
-    </section>
-    
+  <section class="section section-alt" aria-labelledby="offres">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Nos offres climatisation</span>
+        <h2 id="offres">Installation et entretien, à prix clairs</h2>
+      </div>
+      <div class="grid grid-2">
+        <article class="offer">
+          <div class="offer-media" style="background-image:url('assets/img/climatisation-chambre.webp')" role="img" aria-label="Climatiseur mural dans une chambre"></div>
+          <div class="offer-body">
+            <h3>Installation de climatisation monosplit</h3>
+            <p class="price">à partir de <strong>799&nbsp;€</strong> TTC</p>
+            <p>Fourniture et pose pour une installation standard, sous réserve de validation technique préalable.</p>
+            <p class="conditions">Le prix définitif dépend de la configuration de l'installation, de la longueur des liaisons, de l'alimentation électrique disponible et des conditions d'accès. Les éventuels travaux complémentaires sont précisés dans le devis avant intervention.</p>
+            <a class="btn btn-navy btn-sm" href="climatisation.html#offre-monosplit">Découvrir notre offre climatisation <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </div>
+        </article>
+        <article class="offer">
+          <div class="offer-media" style="background-image:url('assets/img/climatisation-technicien.webp')" role="img" aria-label="Technicien contrôlant une unité de climatisation"></div>
+          <div class="offer-body">
+            <h3>Entretien de votre climatisation</h3>
+            <p class="price">à partir de <strong>95&nbsp;€</strong> TTC</p>
+            <p>Un entretien adapté à votre installation pour contribuer à son bon fonctionnement et maintenir votre confort.</p>
+            <p class="conditions">AIRVOLT propose plusieurs formules selon l'état de l'appareil et le niveau de nettoyage nécessaire.</p>
+            <a class="btn btn-navy btn-sm" href="climatisation.html#forfaits-entretien">Découvrir nos forfaits d'entretien <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-    <footer>
-       
-        <div class="social-icons">
-            <a href="https://snapchat.com/t/EcLBGJNE"><i class="fab fa-snapchat"></i></a>
-            <a href="wa.me/33695844271"><i class="fab fa-whatsapp"></i></a>
-            <a href="https://www.instagram.com/airvolt.fr?igsh=MXc2cW5rNXB4cXFsbQ%3D%3D&utm_source=qr"><i class="fab fa-instagram"></i></a>
-        </div>
-        <p>&copy; 2024 AirVolt. Tous droits réservés.</p>
-    </footer>
-    <script>
-        // Gestion de la sidebar 
-        const menuToggle = document.querySelector('.menu-toggle');
-        const nav = document.querySelector('nav');
-    
-        const overlay = document.querySelector('.overlay');
+  <section class="zone" style="background-image:url('assets/img/bandeau-zone.webp')" aria-labelledby="zone-titre">
+    <div class="container">
+      <span class="eyebrow" style="color:#8cc0ff">Zone d'intervention</span>
+      <h2 id="zone-titre">Lyon et environ 20&nbsp;km autour</h2>
+      <p>AIRVOLT intervient principalement à Lyon et dans un rayon d'environ 20&nbsp;km. Des déplacements dans d'autres régions peuvent être étudiés selon la nature et l'importance du chantier.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="contact.html#devis"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>Demander un devis</a>
+        <a class="btn btn-ghost" href="tel:+33695844271"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Appeler AIRVOLT</a>
+      </div>
+    </div>
+  </section>
+</main>
 
-    menuToggle.addEventListener('click', () => {
-    nav.classList.toggle('active'); // Ouvre/ferme la sidebar
-    overlay.classList.toggle('active'); // Active/désactive l'overlay
-    });
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="AIRVOLT — accueil"><svg class="brand-mark" viewBox="0 0 48 44" aria-hidden="true"><path d="M24 1 1 43h12.5L24 23.5 34.5 43H47z" fill="#fff"/><path d="M27.5 17 19 31.5h6L22.5 43 33 27h-6l3.5-10z" fill="#1f7aec" stroke="#0b2b5b" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="brand-text"><span class="brand-name">AIRVOLT</span></span></a>
+        <p>Climatisation, électricité générale et solutions énergétiques pour les particuliers et les professionnels, à Lyon et dans sa région.</p>
+      </div>
+      <div>
+        <h3>Nos activités</h3>
+        <ul>
+          <li><a href="climatisation.html">Climatisation</a></li>
+          <li><a href="electricite.html">Électricité générale</a></li>
+          <li><a href="pompes-a-chaleur.html">Pompes à chaleur</a></li>
+          <li><a href="photovoltaique.html">Photovoltaïque</a></li>
+          <li><a href="professionnels.html">Professionnels</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+33695844271"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>06 95 84 42 71</a></li>
+          <li><a href="mailto:contact@airvolt.fr"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>contact@airvolt.fr</a></li>
+          <li>Lyon et environ 20 km autour</li>
+          <li><a href="contact.html#devis">Demander un devis</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> AIRVOLT — Climatisation, électricité et solutions énergétiques</span>
+      <span>Photos d'illustration, non représentatives de chantiers réalisés.</span>
+    </div>
+  </div>
+</footer>
 
-    overlay.addEventListener('click', () => {
-    nav.classList.remove('active'); // Ferme la sidebar
-    overlay.classList.remove('active'); // Ferme l'overlay
-    });
-    </script>
-    <script>
-        // Gestion du menu déroulant (dropdown)
-        const dropdownToggles = document.querySelectorAll('nav ul li > a');
-    
-        dropdownToggles.forEach(toggle => {
-            toggle.addEventListener('click', (e) => {
-                const parentLi = toggle.parentElement;
-    
-                // Vérifie si un sous-menu existe
-                if (toggle.nextElementSibling && toggle.nextElementSibling.tagName === 'UL') {
-                    e.preventDefault(); // Empêche la redirection
-    
-                    // Basculer la classe active sur le parent
-                    parentLi.classList.toggle('active');
-    
-                    // Fermer les autres sous-menus
-                    dropdownToggles.forEach(otherToggle => {
-                        if (otherToggle !== toggle) {
-                            otherToggle.parentElement.classList.remove('active');
-                        }
-                    });
-                }
-            });
-        });
-    </script>
-    <script>
-           
-    </script>
-    <script>
-        // Gestion des onglets
-        document.querySelectorAll('.tab-item').forEach(item => {
-            item.addEventListener('click', function() {
-                // Désactiver tous les onglets
-                document.querySelectorAll('.tab-item').forEach(i => i.classList.remove('active'));
-                // Masquer tous les contenus
-                document.querySelectorAll('.tab-pane').forEach(pane => pane.classList.remove('active'));
-                
-                // Activer l'onglet cliqué
-                this.classList.add('active');
-                // Montrer le contenu correspondant
-                const target = this.getAttribute('data-target');
-                document.querySelector(target).classList.add('active');
-            });
-        });
-    </script>
+<div class="mobile-bar">
+  <a class="btn btn-navy" href="tel:+33695844271"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Appeler</a>
+  <a class="btn btn-primary" href="contact.html#devis"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>Devis</a>
+</div>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>

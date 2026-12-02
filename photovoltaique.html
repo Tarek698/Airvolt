@@ -1,204 +1,134 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Panneaux Photovoltaïques - Airvolt</title>
-    <link rel="stylesheet" href="style_photovoltaique.css">
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <link rel="icon" sizes="192x192" href="android-chrome-192x192.png">
-    <link rel="icon" sizes="512x512" href="android-chrome-512x512.png">
-    <link rel="icon" sizes="16x16" href="favicon-16x16.png">
-    <link rel="icon" sizes="32x32" href="favicon-32x32.png">
-    <link rel="manifest" href="site.webmanifest">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photovoltaïque à Lyon — étude, installation et diagnostic | AIRVOLT</title>
+  <meta name="description" content="Étude de projet photovoltaïque, fourniture et installation de panneaux et onduleurs, contrôle et diagnostic, à Lyon et dans sa région.">
+  <meta name="theme-color" content="#0b2b5b">
+  <link rel="canonical" href="https://airvolt.fr/photovoltaique.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Photovoltaïque à Lyon — étude, installation et diagnostic | AIRVOLT">
+  <meta property="og:description" content="Étude de projet photovoltaïque, fourniture et installation de panneaux et onduleurs, contrôle et diagnostic, à Lyon et dans sa région.">
+  <meta property="og:locale" content="fr_FR">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap">
+  <link rel="preload" as="image" href="assets/img/hero-photovoltaique.webp">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-    <div class="top-navigation">
-        <a href="index.html" class="top-link active">Particulier</a>
-        <a href="entreprise.html" class="top-link">Entreprise</a>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="container header-top">
+    <a class="brand" href="index.html" aria-label="AIRVOLT — accueil"><svg class="brand-mark" viewBox="0 0 48 44" aria-hidden="true"><path d="M24 1 1 43h12.5L24 23.5 34.5 43H47z" fill="#fff"/><path d="M27.5 17 19 31.5h6L22.5 43 33 27h-6l3.5-10z" fill="#1f7aec" stroke="#0b2b5b" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="brand-text"><span class="brand-name">AIRVOLT</span><span class="brand-tag">Climatisation · Électricité · Solutions énergétiques</span></span></a>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+33695844271" aria-label="Appeler AIRVOLT au 06 95 84 42 71"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>06 95 84 42 71</span></a>
+      <a class="btn btn-primary btn-sm" href="contact.html#devis">Demander un devis</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
     </div>
+  </div>
+  <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+    <div class="container">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="climatisation.html">Climatisation</a></li>
+        <li><a href="electricite.html">Électricité générale</a></li>
+        <li><a href="pompes-a-chaleur.html">Pompes à chaleur</a></li>
+        <li><a href="photovoltaique.html" aria-current="page">Photovoltaïque</a></li>
+        <li><a href="professionnels.html">Professionnels</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<main id="contenu">
+<section class="hero hero-page" style="background-image:url('assets/img/hero-photovoltaique.webp')">
+    <div class="container">
+      <h1>Photovoltaïque</h1>
+      <p class="hero-sub">Valorisez l'énergie solaire</p>
+      <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a><span>/</span>Photovoltaïque</nav>
+    </div>
+  </section>
 
-    <header>
-        <div class="header-content">
-            <button class="menu-toggle" aria-label="Menu">
-                &#9776; <!-- Icône burger -->
-            </button>  
-            <a href="index.html"><img src="logo.png" alt="Air Volt Logo" class="logo"></a>
-            <nav>
-                <ul>   
-                    <li class="dropdown">
-                        <a href="#" class="dropdown-toggle">Nos Produits</a>
-                        <ul class="dropdown-menu">
-                            <li><a href="climatisation_produit.html">Climatisation</a></li>
-                            <li><a href="chauffage_produit.html">Pompe à chaleur</a></li>
-                            <li><a href="photovoltaique_produit.html">Panneaux Photovoltaïques</a></li>
-                            <li><a href="produit_elec.html">Électricité générale</a></li>
-                        </ul>
-                    </li>
-                    <li class="dropdown">
-                        <a href="#" class="dropdown-toggle">Vos Besoins</a>
-                        <ul class="dropdown-menu">
-                            <li><a href="clim.html">Climatisation réversible</a></li>
-                            <li><a href="chauffage.html">Chauffage et Eau chaude</a></li>
-                            <li><a href="produit_ventilation.html">Conditionnement de l'air</a></li>
-                            <li><a href="photovoltaique.html">Production d'énergie renouvelable</a></li>
-                            <li><a href="electricite.html">Électricité générale</a></li>
-                        </ul>
-                    </li>
-                    <li class="dropdown">
-                        <a href="#" class="dropdown-toggle">Aide et Service</a>
-                        <ul class="dropdown-menu">
-                            <li><a href="contact.html">Support technique</a></li>
-                            <li><a href="contrat_entretien.html">Contrat d'entretien</a></li>
-                            <li><a href="urgence.html" class="urgent-link">Urgence</a></li>
-                        </ul>
-                    </li>
-                    <li><a href="présentation.html">Notre société</a></li>
-                </ul>
-            </nav>
-            <div class="contact-info">
-                <a href="formulaire.html" class="cta-button">Besoin d'un devis</a>
-            </div>
-        </div>
-        <div class="overlay"></div>
-    </header>
+  <section class="section">
+    <div class="container">
+      <div class="intro">
+        <p>AIRVOLT vous accompagne dans l'étude de votre projet photovoltaïque.</p>
+        <p>Les panneaux photovoltaïques permettent de produire de l'électricité à partir de l'énergie solaire. L'intérêt du projet dépend de l'exposition, de l'orientation, des ombrages et de la consommation électrique du bâtiment.</p>
+      </div>
+      <div class="grid grid-3" style="margin-top:2.2rem">
+        <article class="card"><div class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></div><h3>Étude de votre installation</h3><p>L'étude tient notamment compte&nbsp;:</p><ul class="check-list"><li>De la configuration et de l'orientation de la toiture ou de la surface disponible.</li><li>De l'exposition au soleil et des éventuels ombrages.</li><li>De la consommation électrique du bâtiment.</li><li>De la puissance envisagée et des équipements associés.</li><li>Des contraintes techniques et administratives.</li></ul></article>
+        <article class="card"><div class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7l10-5Z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></div><h3>Fourniture et installation</h3><p>Selon le projet et les prestations retenues, une installation peut comprendre des panneaux photovoltaïques, des onduleurs ou micro-onduleurs et les raccordements électriques associés.</p><p class="muted">AIRVOLT étudie votre demande afin de préciser les solutions envisageables et le périmètre des travaux.</p></article>
+        <article class="card"><div class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><h3>Contrôle et diagnostic</h3><p>AIRVOLT peut étudier les demandes de contrôle et de diagnostic des installations photovoltaïques selon les équipements concernés et les prestations proposées.</p><p>Le nettoyage des panneaux peut également être étudié selon les conditions d'accès, les contraintes de sécurité et le type d'installation.</p><p class="muted">Les opérations électriques spécifiques sont réalisées conformément aux exigences applicables.</p></article>
+      </div>
+    </div>
+  </section>
 
-    <!-- SECTION HERO -->
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Panneaux Photovoltaïques</h1>
-            <p>Découvrez nos solutions pour produire de l'énergie propre et durable.</p>
-        </div>
-    </section>
+  <section class="section section-alt" aria-labelledby="etude-pv">
+    <div class="container split">
+      <div class="split-media"><img src="assets/img/photovoltaique-toiture.webp" alt="Maison équipée de panneaux photovoltaïques en toiture" loading="lazy" width="900" height="601"></div>
+      <div class="split-body">
+        <span class="eyebrow">Une étude adaptée à votre projet</span>
+        <h2 id="etude-pv">Chaque site a ses particularités</h2>
+        <p>Chaque installation doit être étudiée selon les caractéristiques du site et les besoins du client.</p>
+        <div class="info"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><p>La production et la rentabilité dépendent de nombreux paramètres et ne peuvent pas être garanties sans étude du projet.</p></div>
+      </div>
+    </div>
+  </section>
 
-    <!-- MENU NAVIGATION -->
-    <section class="tab-navigation">
-        <ul class="tab-menu">
-            <li class="tab-item active" data-target="#tab-installation">Installation de Panneaux Solaires</li>
+  <section class="section" aria-labelledby="pv-cta">
+    <div class="container">
+      <div class="cta">
+        <div><h2><span id="pv-cta">Vous souhaitez étudier un projet photovoltaïque&nbsp;?</span></h2><p>Contactez AIRVOLT pour présenter votre bâtiment et vos besoins.</p></div>
+        <div class="btn-row"><a class="btn btn-primary" href="contact.html?prestation=photovoltaique#devis"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>Demander une étude photovoltaïque</a><a class="btn btn-ghost" href="tel:+33695844271"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Appeler AIRVOLT</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="AIRVOLT — accueil"><svg class="brand-mark" viewBox="0 0 48 44" aria-hidden="true"><path d="M24 1 1 43h12.5L24 23.5 34.5 43H47z" fill="#fff"/><path d="M27.5 17 19 31.5h6L22.5 43 33 27h-6l3.5-10z" fill="#1f7aec" stroke="#0b2b5b" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="brand-text"><span class="brand-name">AIRVOLT</span></span></a>
+        <p>Climatisation, électricité générale et solutions énergétiques pour les particuliers et les professionnels, à Lyon et dans sa région.</p>
+      </div>
+      <div>
+        <h3>Nos activités</h3>
+        <ul>
+          <li><a href="climatisation.html">Climatisation</a></li>
+          <li><a href="electricite.html">Électricité générale</a></li>
+          <li><a href="pompes-a-chaleur.html">Pompes à chaleur</a></li>
+          <li><a href="photovoltaique.html">Photovoltaïque</a></li>
+          <li><a href="professionnels.html">Professionnels</a></li>
         </ul>
-    </section>
-
-    <!-- CONTENU DES TABS -->
-    <section class="tab-content">
-        <!-- Tab 1: Installation de Panneaux Solaires -->
-        <div id="tab-installation" class="tab-pane active">
-            <h2>Installation de Panneaux Solaires</h2>
-         
-            <img src="solar_panel-removebg-preview.png" alt="Installation Panneaux Solaires" loading="lazy">
-            <p>Nous proposons des services d'installation complets pour les panneaux solaires photovoltaïques.</p>
-            <p>
-                Notre équipe de professionnels qualifiés s'occupe de l'installation de panneaux photovoltaïques en toute sécurité et efficacité.
-                Nos solutions sont adaptées pour maximiser la production d'énergie à partir du rayonnement solaire. En choisissant nos services,
-                vous investissez dans une énergie propre et renouvelable pour le long terme.
-            </p>
-        </div>
-
-        <!-- Tab 2: Production d'Électricité Verte -->
-        <div id="tab-production" class="tab-pane">
-            <h2>Production d'Électricité Verte</h2>
-            <p>Nos panneaux solaires vous permettent de produire de l'électricité verte pour vos besoins énergétiques.</p>
-            <img src="production-verte.jpg" alt="Production d'Électricité Verte" loading="lazy">
-            <p>
-                Grâce aux panneaux photovoltaïques, vous pouvez produire votre propre électricité de manière autonome. Vous réduisez ainsi
-                votre dépendance aux énergies fossiles et contribuez à la protection de l'environnement. Nos solutions vous permettent de
-                maximiser la production d'électricité, tout en vous assurant une faible empreinte carbone.
-            </p>
-        </div>
-
-        <!-- Tab 3: Maintenance des Installations -->
-        <div id="tab-maintenance" class="tab-pane">
-            <h2>Maintenance des Installations</h2>
-            <p>Nos services de maintenance garantissent la durabilité et l'efficacité de vos panneaux solaires.</p>
-            <img src="maintenance-solaire.jpg" alt="Maintenance Panneaux Solaires" loading="lazy">
-            <p>
-                Pour assurer une performance optimale et prolonger la durée de vie de vos panneaux photovoltaïques, un entretien régulier est essentiel.
-                Nos techniciens qualifiés s'occupent du nettoyage, de l'inspection et de la réparation de vos installations afin de garantir une production
-                énergétique constante et efficace.
-            </p>
-        </div>
-    </section>
-    <!-- PAVÉ D'EXPLICATION DU PROCESSUS D'INSTALLATION POUR LA PRODUCTION D'ÉNERGIE RENOUVELABLE -->
-<section class="installation-explanation">
-    <h2>Processus d'Installation pour la Production d'Énergie Renouvelable</h2>
-    <ol>
-        <li><strong>Étude de faisabilité :</strong> Une visite technique est effectuée pour analyser la toiture et déterminer les besoins énergétiques spécifiques de votre installation.</li>
-        <li><strong>Conception sur mesure :</strong> Nous proposons une solution personnalisée en fonction de vos besoins, avec des panneaux solaires adaptés pour maximiser l'efficacité.</li>
-        <li><strong>Commande et installation :</strong> Après validation, le matériel est commandé et les panneaux sont installés en une journée pour minimiser les perturbations.</li>
-        <li><strong>Suivi et raccordement :</strong> Nos techniciens s’occupent du raccordement au réseau et de la mise en service, vous permettant de commencer la production d'énergie rapidement.</li>
-    </ol>
-    <div class="button-container">
-        <a href="formulaire.html" class="cta-button">Demandez un devis</a>
+      </div>
+      <div class="footer-contact">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+33695844271"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>06 95 84 42 71</a></li>
+          <li><a href="mailto:contact@airvolt.fr"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>contact@airvolt.fr</a></li>
+          <li>Lyon et environ 20 km autour</li>
+          <li><a href="contact.html#devis">Demander un devis</a></li>
+        </ul>
+      </div>
     </div>
-</section>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> AIRVOLT — Climatisation, électricité et solutions énergétiques</span>
+      <span>Photos d'illustration, non représentatives de chantiers réalisés.</span>
+    </div>
+  </div>
+</footer>
 
-
-    <footer>
-        <p>&copy; 2024 AirVolt. Tous droits réservés.</p>
-    </footer>
-
-    <!-- JavaScript pour les onglets -->
-    <script>
-        // Gestion de la sidebar 
-        const menuToggle = document.querySelector('.menu-toggle');
-        const nav = document.querySelector('nav');
-    
-        const overlay = document.querySelector('.overlay');
-
-    menuToggle.addEventListener('click', () => {
-    nav.classList.toggle('active'); // Ouvre/ferme la sidebar
-    overlay.classList.toggle('active'); // Active/désactive l'overlay
-    });
-
-    overlay.addEventListener('click', () => {
-    nav.classList.remove('active'); // Ferme la sidebar
-    overlay.classList.remove('active'); // Ferme l'overlay
-    });
-    </script>
-    <script>
-        // Gestion du menu déroulant (dropdown)
-        const dropdownToggles = document.querySelectorAll('nav ul li > a');
-    
-        dropdownToggles.forEach(toggle => {
-            toggle.addEventListener('click', (e) => {
-                const parentLi = toggle.parentElement;
-    
-                // Vérifie si un sous-menu existe
-                if (toggle.nextElementSibling && toggle.nextElementSibling.tagName === 'UL') {
-                    e.preventDefault(); // Empêche la redirection
-    
-                    // Basculer la classe active sur le parent
-                    parentLi.classList.toggle('active');
-    
-                    // Fermer les autres sous-menus
-                    dropdownToggles.forEach(otherToggle => {
-                        if (otherToggle !== toggle) {
-                            otherToggle.parentElement.classList.remove('active');
-                        }
-                    });
-                }
-            });
-        });
-    </script>
-    <script>
-           
-    </script>
-    <script>
-        // Gestion des onglets
-        document.querySelectorAll('.tab-item').forEach(item => {
-            item.addEventListener('click', function() {
-                // Désactiver tous les onglets
-                document.querySelectorAll('.tab-item').forEach(i => i.classList.remove('active'));
-                // Masquer tous les contenus
-                document.querySelectorAll('.tab-pane').forEach(pane => pane.classList.remove('active'));
-                
-                // Activer l'onglet cliqué
-                this.classList.add('active');
-                // Montrer le contenu correspondant
-                const target = this.getAttribute('data-target');
-                document.querySelector(target).classList.add('active');
-            });
-        });
-    </script>
+<div class="mobile-bar">
+  <a class="btn btn-navy" href="tel:+33695844271"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Appeler</a>
+  <a class="btn btn-primary" href="contact.html#devis"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>Devis</a>
+</div>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>

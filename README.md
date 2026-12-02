@@ -1,35 +1,37 @@
-# Airvolt — site vitrine
+# AIRVOLT — site vitrine
 
-Site vitrine statique pour **Airvolt**, une entreprise d'électricité, de climatisation, de chauffage (pompes à chaleur) et de photovoltaïque.
+Site statique (HTML/CSS/JS, sans framework) conforme au cahier des charges de refonte.
 
 ## Pages
 
-- Présentation de l'entreprise
-- Installation électrique et bornes de recharge
-- Climatisation et traitement de l'air
-- Chauffage et pompes à chaleur
-- Photovoltaïque
-- Contrats d'entretien et garanties
-- Contact
+| Page | Fichier |
+|---|---|
+| Accueil (avec la section Urgence) | `index.html` |
+| Climatisation (offre monosplit + forfaits d'entretien) | `climatisation.html` |
+| Électricité générale | `electricite.html` |
+| Pompes à chaleur | `pompes-a-chaleur.html` |
+| Photovoltaïque | `photovoltaique.html` |
+| Professionnels | `professionnels.html` |
+| Contact / Demande de devis | `contact.html` |
 
-## Stack
+## Structure
 
-- HTML5 / CSS3, sans framework
-- Favicons et `site.webmanifest` pour l'installation sur mobile
-- Fichier `_headers` (Netlify / Cloudflare Pages) :
-  - en-têtes de sécurité : `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`
-  - politique de cache différenciée selon le type de fichier
+- `assets/css/style.css` : feuille de style unique (couleurs, typographie, boutons, cartes)
+- `assets/js/main.js` : menu mobile + envoi du formulaire de devis via EmailJS
+- `assets/img/` : photos optimisées (WebP)
+- `_headers` / `_redirects` : en-têtes et redirections des anciennes adresses (Netlify / Cloudflare Pages)
+
+Les boutons « Demander un devis » peuvent pré-remplir la prestation : `contact.html?prestation=climatisation#devis`
+(clés : `climatisation`, `entretien-climatisation`, `electricite`, `pompe-a-chaleur`, `photovoltaique`, `professionnel`).
+
+## Règles de contenu à respecter
+
+- Le mot « dépannage » n'apparaît que dans la section Urgence de l'accueil.
+- Chaque prix est accompagné de ses conditions.
+- Aucune certification, aide financière ou avis client présenté sans vérification.
 
 ## Lancer en local
 
-Ouvrir `index.html` (ou n'importe quelle page) dans un navigateur, ou servir le dossier :
-
 ```bash
-python3 -m http.server 8000
+python -m http.server 8000
 ```
-
-## Pistes d'amélioration
-
-- Ajouter une `Content-Security-Policy` et `Strict-Transport-Security` dans `_headers`
-- Remplacer `X-XSS-Protection` (obsolète) par la CSP
-- Mutualiser les feuilles de style
