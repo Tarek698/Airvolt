@@ -24,6 +24,11 @@ Site statique (HTML/CSS/JS, sans framework) conforme au cahier des charges de re
 Les boutons « Demander un devis » peuvent pré-remplir la prestation : `contact.html?prestation=climatisation#devis`
 (clés : `climatisation`, `entretien-climatisation`, `electricite`, `pompe-a-chaleur`, `photovoltaique`, `professionnel`).
 
+## Cache
+
+Les pages HTML, le CSS et le JS ne sont pas mis en cache longtemps (voir `_headers`).
+Après une modification de `style.css` ou `main.js`, augmenter le numéro `?v=` dans les 7 pages HTML.
+
 ## Règles de contenu à respecter
 
 - Le mot « dépannage » n'apparaît que dans la section Urgence de l'accueil.
